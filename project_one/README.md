@@ -2,8 +2,8 @@ This project involves using a container to run an instance of nginx that serves 
 
 ### Prerequisite Reading
 - [ ] [What is a container?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-a-container/)
-- [ ][What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/)
-- [ ][Writing a Dockerfile](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/)
+- [ ] [What is an image?](https://docs.docker.com/get-started/docker-concepts/the-basics/what-is-an-image/)
+- [ ] [Writing a Dockerfile](https://docs.docker.com/get-started/docker-concepts/building-images/writing-a-dockerfile/)
 - [ ] [Building an image](https://docs.docker.com/get-started/docker-concepts/building-images/build-tag-and-publish-an-image/)
 - [ ] [Publishing ports](https://docs.docker.com/get-started/docker-concepts/running-containers/publishing-ports/)
 - [ ] [Sharing local files](https://docs.docker.com/get-started/docker-concepts/running-containers/sharing-local-files/)
