@@ -1,0 +1,33 @@
+services:
+  web:
+    build: ./web
+    ports:
+      - "8080:80"
+    depends_on:
+      app:
+        condition: service_started
+        restart: true
+
+  app:
+    build: ./app
+    environment:
+      APP_DEBUG: "true"
+      LOG_CHANNEL: stderr
+      DB_HOST: db
+      DB_DATABASE: app_db
+      DB_USERNAME: app_user
+      DB_PASSWORD: password
+
+  db:
+    image: mariadb:11.8
+    environment:
+      MARIADB_RANDOM_ROOT_PASSWORD: "true"
+      MARIADB_DATABASE: app_db
+      MARIADB_USER: app_user
+      MARIADB_PASSWORD: password
+    volumes:
+      - ./init.sql:/docker-entrypoint-initdb.d/init.sql:ro
+      - db:/var/lib/mysql
+
+volumes:
+  db:

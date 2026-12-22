@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Books</title>
+    <script type="module" src="/src/main.js"></script>
+  </head>
+  <body>
+    <h1>Books</h1>
+    <ul id="books"></ul>
+    <p id="error" role="alert"></p>
+
+    <h2>Add a book</h2>
+    <form id="add-book">
+      <label>Title <input name="title" maxlength="255" required /></label>
+      <label>Author <input name="author" maxlength="255" required /></label>
+      <button type="submit">Add</button>
+    </form>
+  </body>
+</html>
