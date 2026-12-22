@@ -2,5 +2,5 @@
 [README](./project_one/README.md)
 
 ## Project Two
-TODO
+[README](./project_two/README.md)
 
